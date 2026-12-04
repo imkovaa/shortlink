@@ -1,0 +1,4 @@
+fastapi>=0.115
+uvicorn[standard]>=0.30
+# opentelemetry-api 1.46 casse la télémétrie de FastAPI 0.165 (get_logger). À retirer quand corrigé.
+opentelemetry-api<1.46

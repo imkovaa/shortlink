@@ -1,0 +1,14 @@
+services:
+  shortlink:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      SHORTLINK_API_KEY: ${SHORTLINK_API_KEY:?Définis SHORTLINK_API_KEY dans .env}
+      SHORTLINK_BASE_URL: http://localhost:8000
+    volumes:
+      - shortlink-data:/data
+    restart: unless-stopped
+
+volumes:
+  shortlink-data:
