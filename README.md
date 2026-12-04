@@ -1,6 +1,6 @@
 # 🔗 shortlink
 
-![CI](https://github.com/<ton-pseudo>/shortlink/actions/workflows/ci.yml/badge.svg)
+![CI](https://github.com/imkovaa/shortlink/actions/workflows/ci.yml/badge.svg)
 ![Python](https://img.shields.io/badge/python-3.12-blue)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-ready-2496ED?logo=docker&logoColor=white)
